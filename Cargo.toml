@@ -1,0 +1,6 @@
+[package]
+name = "konverter-satuan"
+version = "0.1.0"
+edition = "2021"
+description = "CLI Rust konverter satuan berbahasa Indonesia: panjang, berat, suhu, volume, dan waktu."
+license = "MIT"
