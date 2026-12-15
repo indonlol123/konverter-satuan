@@ -47,3 +47,7 @@ cargo test
 ## Lisensi
 
 MIT
+
+## Versi Android
+
+Konverter Satuan juga tersedia sebagai aplikasi Android. Unduh APK dari [GitHub Releases](https://github.com/indonlol123/konverter-satuan/releases/latest), lalu pasang berkas `konverter-satuan-v1.0.0.apk`. Kode sumber Android dan cara build ulang ada di folder [`android/`](android/).
